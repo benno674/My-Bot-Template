@@ -65,5 +65,5 @@ Everything is an environment variable. Only `DISCORD_TOKEN` and `GEMINI_API_KEY`
 
 ## First things to do
 
-- `mods help` lists all commands.
-- `mods setup` shows the per-server settings (command channel, shop roles, and so on).
+- `mods or your prefix help` lists all commands.
+- `mods or your prefix setup` shows the per-server settings (command channel, shop roles, and so on).
