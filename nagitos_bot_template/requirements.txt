@@ -1,0 +1,9 @@
+discord.py[voice]>=2.7
+davey
+PyNaCl
+aiohttp
+flask
+google-genai
+Pillow
+yt-dlp[default]
+imageio-ffmpeg
